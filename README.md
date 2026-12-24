@@ -12,7 +12,7 @@ A bench device for quality control of assembled printed circuit boards in medium
 | | |
 |---|---|
 | **Ebenezer Asabre** | Firmware |
-| **D. Hinne** | Hardware design |
+| **D. Hinneh** | Hardware design |
 | **S. S. Kaminsky** | Supervisor |
 
 ## What the firmware does
