@@ -54,4 +54,4 @@ The firmware source code from 2019 was not preserved, so this repository documen
 
 ---
 
-© 2019 Ebenezer Asabre and D. Hinne. All rights reserved.
+© 2019 Ebenezer Asabre and D. Henneh. All rights reserved.
